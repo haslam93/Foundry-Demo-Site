@@ -4,13 +4,45 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:43:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:31:34 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/a261cccc18bb216bf0e2a1b255817066c7d1dfa4</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 08:37:12 GMT</pubDate>
+      <guid isPermaLink="false">e94d0237314f31a70fcb</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/b2a0b47cfe86d2e95d2472d77bf39c2db5f09159</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 11:40:50 GMT</pubDate>
+      <guid isPermaLink="false">c4986f7414f6126ab715</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/9ed5e7cd6c51bcbec5acfc81c4b0a75168d89643</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Fri, 27 Nov 2026 07:51:29 GMT</pubDate>
       <guid isPermaLink="false">98992905620976655e20</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework .NET samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/feff68a739ef89d4d2f60d63825c1780c9aa3e02</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 27 Nov 2026 17:31:30 GMT</pubDate>
+      <guid isPermaLink="false">554804c28bf80fa842c3</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/9be7dedadc1506aeb6425546926e4459f7439f49</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 26 Nov 2026 16:23:00 GMT</pubDate>
+      <guid isPermaLink="false">a37ec8182fead901c86e</guid>
       <category>updated</category>
     </item>
     <item>
@@ -451,38 +483,6 @@
       <description>Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn&amp;8217;t require you to build the same integrations, copy the same instructions, and troubleshoot the same...</description>
       <pubDate>Wed, 18 Nov 2026 17:00:18 GMT</pubDate>
       <guid isPermaLink="false">ca637e2721a42a7a0109</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Browser Automation Tool in Microsoft Foundry : Ignite’26 Announcements</title>
-      <link>https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite</link>
-      <description>Enterprise-ready cloud browsers for every Foundry agent: MCP action batching, Live View and Take control, session recording, VNet injection, browser proxy, profile reuse, secret management, and CAPTCHA handling.</description>
-      <pubDate>Wed, 18 Nov 2026 17:00:47 GMT</pubDate>
-      <guid isPermaLink="false">9ad0738f8bbb7d2664b6</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Unified Model API in Azure API Management</title>
-      <link>https://azure.microsoft.com/updates?id=580036</link>
-      <description>Azure API Management now offers the Unified Model API, a standardized way to connect applications to AI models from multiple providers without managing different API interfaces and integration requirements.Building applications with multiple AI models oft</description>
-      <pubDate>Tue, 17 Nov 2026 20:00:32 GMT</pubDate>
-      <guid isPermaLink="false">a3c5a7b930a59dd54b2c</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Microsoft Foundry Support for Business Applications in Work IQ</title>
-      <link>https://azure.microsoft.com/updates?id=579680</link>
-      <description>Business Applications in Work IQ helps developers build business-connected agents faster in Microsoft Foundry, reducing custom integration work and turning enterprise data into actionable workflows. Organizations gain more value from their existing busine</description>
-      <pubDate>Tue, 17 Nov 2026 20:00:32 GMT</pubDate>
-      <guid isPermaLink="false">2bcf6892bd9e16d47608</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway</title>
-      <link>https://azure.microsoft.com/updates?id=580055</link>
-      <description>The integration between Microsoft Agent 365 and Azure API Management is now generally available, enabling organizations to centrally govern AI agents and MCP tools while enforcing security and access policies at runtime through Azure API Management and Az</description>
-      <pubDate>Tue, 17 Nov 2026 20:00:32 GMT</pubDate>
-      <guid isPermaLink="false">19dfd46ac3d721c810f6</guid>
       <category>published</category>
     </item>
   </channel>
