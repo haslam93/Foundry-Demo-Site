@@ -4,7 +4,47 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 19:31:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:07:54 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: The official Foundry sample collection</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/ee47eda335834c16176d9d40e0219c10795e300c</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 01 Dec 2026 18:23:10 GMT</pubDate>
+      <guid isPermaLink="false">cba4edecd61368b5208f</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/e5653078a35b84776cf6796e97036ee552f94c2d</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 01 Dec 2026 05:16:08 GMT</pubDate>
+      <guid isPermaLink="false">5f969b7b326cce813d0a</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/9fb8620f73ac0284c7135497455edfe89034d357</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 01 Dec 2026 18:12:17 GMT</pubDate>
+      <guid isPermaLink="false">4f100f109f394fd10c7f</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework .NET samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/791c3e6ada3f6cf469ac4b8765fe3755652909f1</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 01 Dec 2026 14:35:01 GMT</pubDate>
+      <guid isPermaLink="false">9724fbb3ce414b69d146</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Connect a knowledge base to an agent</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 01 Dec 2026 23:14:00 GMT</pubDate>
+      <guid isPermaLink="false">25beb63ac3995f1eefc7</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/a261cccc18bb216bf0e2a1b255817066c7d1dfa4</link>
@@ -19,6 +59,78 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Mon, 30 Nov 2026 11:40:50 GMT</pubDate>
       <guid isPermaLink="false">c4986f7414f6126ab715</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Turn traces into evaluation datasets</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/traces-to-dataset</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">5d31fc6ccfd28196d41f</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: The current azure.yaml agent contract</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">321c98c3900971348e1e</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Set up agent tracing</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">13e6a9b7192eadba4f97</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Monitor agents and enable continuous evaluation</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">2b1c5e5c536dab4b8654</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Long-running agent reference</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">c1b82f0f82d89a7b9066</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Evaluate a Foundry agent</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">b509d96d34a812b86cad</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Configure Foundry guardrails and controls</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">886ccfbeb745e621b80f</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Cloud evaluation with the Foundry SDK</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/cloud-evaluation</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">034bf23c0fd1adeb84cc</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Agent networking architecture deep dive</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
+      <guid isPermaLink="false">e8bf327cbd914b2bd5a8</guid>
       <category>updated</category>
     </item>
     <item>
@@ -46,27 +158,11 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: The current azure.yaml agent contract</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Thu, 26 Nov 2026 23:05:00 GMT</pubDate>
-      <guid isPermaLink="false">7bbf0cc81a059410aa9a</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Configure and use agent toolboxes</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Thu, 26 Nov 2026 15:04:00 GMT</pubDate>
       <guid isPermaLink="false">706e46edea1c73c24dcb</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Agent networking architecture deep dive</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 25 Nov 2026 04:04:00 GMT</pubDate>
-      <guid isPermaLink="false">7ab01fa1c2e834e2ea5c</guid>
       <category>updated</category>
     </item>
     <item>
@@ -211,14 +307,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
       <guid isPermaLink="false">b751c1b9b6c8783c6337</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Connect a knowledge base to an agent</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">50adcfc10a7eab0594ad</guid>
       <category>updated</category>
     </item>
     <item>
@@ -395,94 +483,6 @@
       <description>Multi-turn evaluation is now in public preview in Microsoft Foundry. You can assess complete agent conversations against your quality standards, not only individual responses.A response can look correct on its own and still be part of a conversation that</description>
       <pubDate>Fri, 20 Nov 2026 22:56:51 GMT</pubDate>
       <guid isPermaLink="false">14566b54f240d87f3987</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Serve open models in production with Foundry Managed Compute</title>
-      <link>https://devblogs.microsoft.com/foundry/managed-compute-ga</link>
-      <description>Managed Compute serves open models on dedicated GPUs in Microsoft Foundry, with Global and US or EU Data Zone deployments.</description>
-      <pubDate>Fri, 20 Nov 2026 15:00:44 GMT</pubDate>
-      <guid isPermaLink="false">91870ddb70adb60e6235</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Documentation changed: Foundry role-based access control</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Thu, 19 Nov 2026 23:13:00 GMT</pubDate>
-      <guid isPermaLink="false">809db2e3cc481ebd32f2</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Build trusted autonomous agents for your team with Microsoft Foundry</title>
-      <link>https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry</link>
-      <description>Enterprises are all-in on AI agents, but the ROI hasn’t followed. What’s holding those agents back isn’t capability. Today’s agents can do remarkable work on their own. They can solve math problems that stumped mathematicians for decades, build functional operating systems from scratch, and teach...</description>
-      <pubDate>Thu, 19 Nov 2026 19:53:30 GMT</pubDate>
-      <guid isPermaLink="false">b49fecb469fdcea06c8d</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>What’s new in Foundry Agent Service at Ignite 2026</title>
-      <link>https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026</link>
-      <description>Your customers don&amp;8217;t judge agents by how well they demo. They judge them by whether the work gets done: the case resolved, the report delivered, the follow-up sent. That takes more than a model. It takes the right context and tools, a runtime that holds up under real demand, and a way to keep...</description>
-      <pubDate>Wed, 18 Nov 2026 17:00:28 GMT</pubDate>
-      <guid isPermaLink="false">1944adf6fdfb580aaf0c</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>The Foundry Dev Pack is here: build Foundry agents your way</title>
-      <link>https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way</link>
-      <description>Your next agent can start wherever you like to build: in your editor, at the terminal, or with your favorite coding agent. At Microsoft Ignite, we&amp;8217;re making that first step easier: the Foundry Dev Pack (aka.ms/foundrydevpack) is now generally available, bringing the Microsoft Foundry developer...</description>
-      <pubDate>Wed, 18 Nov 2026 17:00:39 GMT</pubDate>
-      <guid isPermaLink="false">777949ee2290c08ea844</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Sample changed: The official Foundry sample collection</title>
-      <link>https://github.com/microsoft-foundry/foundry-samples/commit/17cd7b5b39412c4afb6f5805fd6ecd7f6ee12629</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 18 Nov 2026 17:32:40 GMT</pubDate>
-      <guid isPermaLink="false">ea92bf02bd6ebd952b35</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Foundry hosted-agent examples</title>
-      <link>https://github.com/microsoft-foundry/foundry-samples/commit/5602f8aed62300bc2c53b0e299f713c002c01b74</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 18 Nov 2026 14:34:22 GMT</pubDate>
-      <guid isPermaLink="false">ed1bc0a4a988f3520283</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries</title>
-      <link>https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026</link>
-      <description>What is new for hosted agents in Foundry Agent Service at Ignite 2026: shared subnet IPs, private CA trust, network egress controls, deployment to your own AKS clusters, resilient execution and memory snapshots.</description>
-      <pubDate>Wed, 18 Nov 2026 17:00:54 GMT</pubDate>
-      <guid isPermaLink="false">9486c152abc6837f2048</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Documentation changed: The dedicated AI gateway tier</title>
-      <link>https://learn.microsoft.com/en-us/azure/api-management/ai-gateway-overview</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 18 Nov 2026 23:20:00 GMT</pubDate>
-      <guid isPermaLink="false">8e94c5fae48f8c17f1b5</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Govern and secure AI gateway assets</title>
-      <link>https://learn.microsoft.com/en-us/azure/api-management/ai-gateway-govern-secure-assets</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 18 Nov 2026 23:20:00 GMT</pubDate>
-      <guid isPermaLink="false">32175946f4839c982b47</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry</title>
-      <link>https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry</link>
-      <description>Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn&amp;8217;t require you to build the same integrations, copy the same instructions, and troubleshoot the same...</description>
-      <pubDate>Wed, 18 Nov 2026 17:00:18 GMT</pubDate>
-      <guid isPermaLink="false">ca637e2721a42a7a0109</guid>
       <category>published</category>
     </item>
   </channel>
