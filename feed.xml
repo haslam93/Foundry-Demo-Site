@@ -4,7 +4,47 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:53:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:07:01 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/0cb0614d694100883fb4e38921979f18179395c2</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 04 Dec 2026 14:55:04 GMT</pubDate>
+      <guid isPermaLink="false">9a2e5a493abd7462a6ba</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework .NET samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/a8bd86891c84c3271a9c28f6e2e603ef4c6fb520</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 04 Dec 2026 13:55:43 GMT</pubDate>
+      <guid isPermaLink="false">3a5f24edc118f182bb6d</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: The official Foundry sample collection</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/c22283c56bfa96272875fdb45b27db4e673a9677</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 03 Dec 2026 15:27:12 GMT</pubDate>
+      <guid isPermaLink="false">dcbc1e48f73084819dcf</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/ea621c77c3bfe62a2cca91a060300ec84f5faa39</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 03 Dec 2026 10:41:28 GMT</pubDate>
+      <guid isPermaLink="false">c4fe83473d5c11eecd5f</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: AI Gateway hands-on labs</title>
+      <link>https://github.com/Azure-Samples/AI-Gateway/commit/caa5f145a8fa60714e3063663601b26f86a288f2</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 03 Dec 2026 10:54:55 GMT</pubDate>
+      <guid isPermaLink="false">62a1495796ca05aca1e2</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: The official Foundry sample collection</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/c3100a55936c080618c64d5339e310ea1a9ff8c8</link>
@@ -443,46 +483,6 @@
       <description>In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails surfaces those requir</description>
       <pubDate>Mon, 23 Nov 2026 21:15:04 GMT</pubDate>
       <guid isPermaLink="false">7f69dce81756aaa336de</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: IQ Retriever Zero in Foundry IQ</title>
-      <link>https://azure.microsoft.com/updates?id=581343</link>
-      <description>Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model that answers the</description>
-      <pubDate>Mon, 23 Nov 2026 21:13:44 GMT</pubDate>
-      <guid isPermaLink="false">119e0a385aac040645c0</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581358</link>
-      <description>Human annotation for agent evaluations is in public preview in Microsoft Foundry, as announced in the Microsoft IQ launch blog.Reviewers can add ratings, tags, comments, and expected outputs to agent traces. Use annotated conversation traces to build eval</description>
-      <pubDate>Mon, 23 Nov 2026 21:11:23 GMT</pubDate>
-      <guid isPermaLink="false">377efeeedca9bd97a153</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ</title>
-      <link>https://azure.microsoft.com/updates?id=581333</link>
-      <description>Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you provide. Agents ca</description>
-      <pubDate>Mon, 23 Nov 2026 21:16:32 GMT</pubDate>
-      <guid isPermaLink="false">c0afcd1b4e6f46ea5b09</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581378</link>
-      <description>Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced routing mode acros</description>
-      <pubDate>Mon, 23 Nov 2026 20:32:57 GMT</pubDate>
-      <guid isPermaLink="false">a417789decf8870d14fa</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code</title>
-      <link>https://azure.microsoft.com/updates?id=581463</link>
-      <description>Microsoft Foundry governance guidance is now available in Foundry Canvas and the Foundry Toolkit for Visual Studio Code. As developers build agents, both experiences surface relevant policies for agent types, models, toolboxes, and guardrails, with warnin</description>
-      <pubDate>Sat, 21 Nov 2026 00:45:13 GMT</pubDate>
-      <guid isPermaLink="false">eea2ae26942e5be5b0bd</guid>
       <category>published</category>
     </item>
   </channel>
