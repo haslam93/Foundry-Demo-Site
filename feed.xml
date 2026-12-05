@@ -4,7 +4,23 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 15:07:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:48:14 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: The official Foundry sample collection</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/dc0acb9218fa6ccd5beeb54413f4d4a29fee0cf3</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 00:13:05 GMT</pubDate>
+      <guid isPermaLink="false">48d7fcdecb741064cea8</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Connect a knowledge base to an agent</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 05:04:00 GMT</pubDate>
+      <guid isPermaLink="false">684b87f30ba24a0c8661</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Agent Framework: source and release notes</title>
       <link>https://github.com/microsoft/agent-framework/commit/0cb0614d694100883fb4e38921979f18179395c2</link>
@@ -14,11 +30,35 @@
       <category>updated</category>
     </item>
     <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/567e4d458b59b83ac9b19088a43a2853094c6df1</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 04 Dec 2026 19:04:49 GMT</pubDate>
+      <guid isPermaLink="false">0b720372a39fe6ba759d</guid>
+      <category>updated</category>
+    </item>
+    <item>
       <title>Sample changed: Agent Framework .NET samples</title>
       <link>https://github.com/microsoft/agent-framework/commit/a8bd86891c84c3271a9c28f6e2e603ef4c6fb520</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Fri, 04 Dec 2026 13:55:43 GMT</pubDate>
       <guid isPermaLink="false">3a5f24edc118f182bb6d</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework .NET samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/8fc9c58dfe1966dd23602cbc23dd5fee6fc9d99a</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 04 Dec 2026 18:14:20 GMT</pubDate>
+      <guid isPermaLink="false">860dd15e93f7d7b23d5e</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Foundry Agent Service overview</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 04 Dec 2026 23:14:00 GMT</pubDate>
+      <guid isPermaLink="false">f4c3f386534349b14891</guid>
       <category>updated</category>
     </item>
     <item>
@@ -155,14 +195,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Tue, 01 Dec 2026 14:35:01 GMT</pubDate>
       <guid isPermaLink="false">9724fbb3ce414b69d146</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Connect a knowledge base to an agent</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 01 Dec 2026 23:14:00 GMT</pubDate>
-      <guid isPermaLink="false">25beb63ac3995f1eefc7</guid>
       <category>updated</category>
     </item>
     <item>
@@ -382,14 +414,6 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Foundry Agent Service overview</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">7574759dd197128914b8</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Claude models: current availability and limits</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -459,30 +483,6 @@
       <description>Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a model, model router f</description>
       <pubDate>Mon, 23 Nov 2026 20:29:36 GMT</pubDate>
       <guid isPermaLink="false">86ee6680fbbbb155f34f</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581383</link>
-      <description>Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route only to supported</description>
-      <pubDate>Mon, 23 Nov 2026 20:31:40 GMT</pubDate>
-      <guid isPermaLink="false">652e571c4127a63129b0</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Use model router with AI Gateway</title>
-      <link>https://azure.microsoft.com/updates?id=581398</link>
-      <description>Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request. The gateway combines that ranking with the alias's priorities and weights to select a backend, while its access cont</description>
-      <pubDate>Mon, 23 Nov 2026 20:15:53 GMT</pubDate>
-      <guid isPermaLink="false">6d10e77248304b3af421</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581338</link>
-      <description>In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails surfaces those requir</description>
-      <pubDate>Mon, 23 Nov 2026 21:15:04 GMT</pubDate>
-      <guid isPermaLink="false">7f69dce81756aaa336de</guid>
       <category>published</category>
     </item>
   </channel>
