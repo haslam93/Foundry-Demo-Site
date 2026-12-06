@@ -4,7 +4,7 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:48:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:49:24 GMT</lastBuildDate>
     <item>
       <title>Sample changed: The official Foundry sample collection</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/dc0acb9218fa6ccd5beeb54413f4d4a29fee0cf3</link>
@@ -14,11 +14,67 @@
       <category>updated</category>
     </item>
     <item>
+      <title>Documentation changed: The current azure.yaml agent contract</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">5a29bb546c9feba4317c</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Migrate older hosted-agent preview deployments</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">87bde7f389cfce8feacd</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Hosted-agent GitHub Actions CI/CD</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent?pivots=azd</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">c0a8013e5f6c58e153ef</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Foundry MCP server tool catalog</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/mcp/available-tools</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">b825b9dd35245f91fa2d</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Foundry Agent Service overview</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">574bb51b20bb8d913d6e</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Create and deploy your first hosted agent</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">c19aab9a812064bf44b6</guid>
+      <category>updated</category>
+    </item>
+    <item>
       <title>Documentation changed: Connect a knowledge base to an agent</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Sat, 05 Dec 2026 05:04:00 GMT</pubDate>
       <guid isPermaLink="false">684b87f30ba24a0c8661</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Agent networking architecture deep dive</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 05 Dec 2026 18:07:00 GMT</pubDate>
+      <guid isPermaLink="false">cf6595d13ccaca7a75ef</guid>
       <category>updated</category>
     </item>
     <item>
@@ -51,14 +107,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Fri, 04 Dec 2026 18:14:20 GMT</pubDate>
       <guid isPermaLink="false">860dd15e93f7d7b23d5e</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Foundry Agent Service overview</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 04 Dec 2026 23:14:00 GMT</pubDate>
-      <guid isPermaLink="false">f4c3f386534349b14891</guid>
       <category>updated</category>
     </item>
     <item>
@@ -118,22 +166,6 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Migrate older hosted-agent preview deployments</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 02 Dec 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">fe00f7e4a7cec0e83513</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Hosted-agent GitHub Actions CI/CD</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent?pivots=azd</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 02 Dec 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">a459b7abad3ce9af3782</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Hosted agents: direct-code deployment</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent-code</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -142,27 +174,11 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Create and deploy your first hosted agent</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 02 Dec 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">7ac44c66745467b94bff</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Configure private networking for Agent Service</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/virtual-networks</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Wed, 02 Dec 2026 15:07:00 GMT</pubDate>
       <guid isPermaLink="false">ad9c5c9cb30d7a288e04</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Agent networking architecture deep dive</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 02 Dec 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">e429c46e8b8fec79a69e</guid>
       <category>updated</category>
     </item>
     <item>
@@ -219,14 +235,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
       <guid isPermaLink="false">5d31fc6ccfd28196d41f</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: The current azure.yaml agent contract</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
-      <guid isPermaLink="false">321c98c3900971348e1e</guid>
       <category>updated</category>
     </item>
     <item>
@@ -475,14 +483,6 @@
       <description>In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what to improve first.Use agent optimizer to test potential fi</description>
       <pubDate>Mon, 23 Nov 2026 21:10:07 GMT</pubDate>
       <guid isPermaLink="false">9adb78314d99d3f2adfc</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581388</link>
-      <description>Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a model, model router f</description>
-      <pubDate>Mon, 23 Nov 2026 20:29:36 GMT</pubDate>
-      <guid isPermaLink="false">86ee6680fbbbb155f34f</guid>
       <category>published</category>
     </item>
   </channel>
