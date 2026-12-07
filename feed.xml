@@ -4,21 +4,77 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 15:49:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:57:22 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/34a6cdbc803d7da90596064baec149593669a427</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 07 Dec 2026 10:45:51 GMT</pubDate>
+      <guid isPermaLink="false">eeb6006571c17dde9c6b</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/557dc618d1783220afa2a0411019ac75edd06d32</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 07 Dec 2026 14:09:04 GMT</pubDate>
+      <guid isPermaLink="false">faed4011375578a3c83f</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework .NET samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/05e5fe82a560672d6a04d688e294f5d1732daefc</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 07 Dec 2026 18:33:49 GMT</pubDate>
+      <guid isPermaLink="false">49a4c01b19a2eacaf8ca</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Long-running agent reference</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 07 Dec 2026 18:08:00 GMT</pubDate>
+      <guid isPermaLink="false">fe69378276b1959f063d</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales</title>
+      <link>https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026</link>
+      <description>Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition.</description>
+      <pubDate>Mon, 07 Dec 2026 18:02:11 GMT</pubDate>
+      <guid isPermaLink="false">f4425046c908ffcc5521</guid>
+      <category>published</category>
+    </item>
+    <item>
+      <title>Documentation changed: The current azure.yaml agent contract</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
+      <guid isPermaLink="false">5aa46a4178f405f4389d</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Configure and use agent toolboxes</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
+      <guid isPermaLink="false">288f0b5e47ac96dd8e32</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Agent-to-agent integration with A2A</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
+      <guid isPermaLink="false">e26f395fe257e3ca4175</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: The official Foundry sample collection</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/dc0acb9218fa6ccd5beeb54413f4d4a29fee0cf3</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Sat, 05 Dec 2026 00:13:05 GMT</pubDate>
       <guid isPermaLink="false">48d7fcdecb741064cea8</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: The current azure.yaml agent contract</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
-      <guid isPermaLink="false">5a29bb546c9feba4317c</guid>
       <category>updated</category>
     </item>
     <item>
@@ -254,14 +310,6 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Long-running agent reference</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
-      <guid isPermaLink="false">c1b82f0f82d89a7b9066</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Evaluate a Foundry agent</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -307,14 +355,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Thu, 26 Nov 2026 16:23:00 GMT</pubDate>
       <guid isPermaLink="false">a37ec8182fead901c86e</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Configure and use agent toolboxes</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Thu, 26 Nov 2026 15:04:00 GMT</pubDate>
-      <guid isPermaLink="false">706e46edea1c73c24dcb</guid>
       <category>updated</category>
     </item>
     <item>
@@ -438,51 +478,11 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Agent-to-agent integration with A2A</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 23:16:00 GMT</pubDate>
-      <guid isPermaLink="false">7320c6979776e5c83640</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>[Launched] Public Preview: Style and instruction control for HD V3 voices in Azure Speech in Foundry Tools</title>
       <link>https://azure.microsoft.com/updates?id=581353</link>
       <description>Azure Speech in Foundry Tools provides HD V3 voices with style and instruction control in public preview.Use supported controls to shape voice delivery for voice agents, narration, and other speech experiences.Learn more.</description>
       <pubDate>Mon, 23 Nov 2026 21:12:25 GMT</pubDate>
       <guid isPermaLink="false">8504ebded4f7283156eb</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581393</link>
-      <description>Model router in Microsoft Foundry now supports the Responses API protocol in general availability on both resource and project endpoints. Set model to your model router deployment name to add automatic model selection to Responses-based applications and a</description>
-      <pubDate>Mon, 23 Nov 2026 20:28:24 GMT</pubDate>
-      <guid isPermaLink="false">4e076ac9c8eb9abfc4a1</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Files knowledge source for Foundry IQ</title>
-      <link>https://azure.microsoft.com/updates?id=581368</link>
-      <description>Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.</description>
-      <pubDate>Mon, 23 Nov 2026 21:08:46 GMT</pubDate>
-      <guid isPermaLink="false">64286e9420e5556e92cc</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Deploy hosted agents from your own container registry in Foundry Toolkit for VS Code</title>
-      <link>https://azure.microsoft.com/updates?id=581478</link>
-      <description>Foundry Toolkit for Visual Studio Code now deploys hosted agents from prebuilt images in customer-managed container registries, including registries other than Azure Container Registry. Choose the matching registry connection in your Foundry project; the</description>
-      <pubDate>Mon, 23 Nov 2026 20:13:42 GMT</pubDate>
-      <guid isPermaLink="false">7031af7d0fbe25d5c8c1</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[Launched] Generally Available: Agent insights in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581363</link>
-      <description>In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what to improve first.Use agent optimizer to test potential fi</description>
-      <pubDate>Mon, 23 Nov 2026 21:10:07 GMT</pubDate>
-      <guid isPermaLink="false">9adb78314d99d3f2adfc</guid>
       <category>published</category>
     </item>
   </channel>
