@@ -4,7 +4,79 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 19:57:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:50:18 GMT</lastBuildDate>
+    <item>
+      <title>python-1.27.0</title>
+      <link>https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0</link>
+      <description>Added - agent-framework-core, agent-framework-hyperlight, agent-framework-monty: Preserve MCP server information-flow labels on generated tool results and retain restrictions across retries, persistence, and replay (9879) - samples: Add a Freehand-inspired harness example (10631) Changed -...</description>
+      <pubDate>Tue, 08 Dec 2026 15:16:29 GMT</pubDate>
+      <guid isPermaLink="false">486c63b5a4b1fe919c9d</guid>
+      <category>published</category>
+    </item>
+    <item>
+      <title>dotnet-1.29.0</title>
+      <link>https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0</link>
+      <description>[1.29.0] - 2026-12-07 Added Microsoft.Agents.AI: Opt in to saving the user message and partial assistant reply when streaming is cancelled. Set PersistPartialMessagesOnCancellation for the agent or override it for one run (9790 by @marcominerva). Microsoft.Agents.AI.Workflows: Workflow agents expose...</description>
+      <pubDate>Tue, 08 Dec 2026 13:31:11 GMT</pubDate>
+      <guid isPermaLink="false">b8a0072c259b3ffb59fc</guid>
+      <category>published</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/f862651e605ec254eb2387b2ddfff46343235a29</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 16:19:24 GMT</pubDate>
+      <guid isPermaLink="false">3dad52bd435fbbfeafa4</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/f23e1010867dc3238f92503dcbc8df1071a46c83</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 11:47:45 GMT</pubDate>
+      <guid isPermaLink="false">255c378647f9af8e592a</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Foundry hosted agents: run coding harnesses like OpenCode and Pi</title>
+      <link>https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents</link>
+      <description>Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026.</description>
+      <pubDate>Tue, 08 Dec 2026 14:34:28 GMT</pubDate>
+      <guid isPermaLink="false">cc8ee2b5300d424f9499</guid>
+      <category>published</category>
+    </item>
+    <item>
+      <title>Documentation changed: Set up agent tracing</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
+      <guid isPermaLink="false">f1af9511b539341fe512</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Long-running agent reference</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
+      <guid isPermaLink="false">e42862ef0ef7b4504527</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Foundry role-based access control</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
+      <guid isPermaLink="false">f4a308032f32b6fb1ccd</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Foundry Agent Service overview</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
+      <guid isPermaLink="false">b64264780260c4363186</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/34a6cdbc803d7da90596064baec149593669a427</link>
@@ -30,12 +102,12 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Long-running agent reference</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 07 Dec 2026 18:08:00 GMT</pubDate>
-      <guid isPermaLink="false">fe69378276b1959f063d</guid>
-      <category>updated</category>
+      <title>Hosted agents on your own AKS cluster, in public preview</title>
+      <link>https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview</link>
+      <description>Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started.</description>
+      <pubDate>Mon, 07 Dec 2026 21:32:38 GMT</pubDate>
+      <guid isPermaLink="false">3ee4295014df3d584788</guid>
+      <category>published</category>
     </item>
     <item>
       <title>Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales</title>
@@ -99,14 +171,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
       <guid isPermaLink="false">b825b9dd35245f91fa2d</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Foundry Agent Service overview</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Sat, 05 Dec 2026 23:04:00 GMT</pubDate>
-      <guid isPermaLink="false">574bb51b20bb8d913d6e</guid>
       <category>updated</category>
     </item>
     <item>
@@ -294,14 +358,6 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Set up agent tracing</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 30 Nov 2026 23:13:00 GMT</pubDate>
-      <guid isPermaLink="false">13e6a9b7192eadba4f97</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Monitor agents and enable continuous evaluation</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -428,62 +484,6 @@
       <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
       <guid isPermaLink="false">f28ce18135c61a47626d</guid>
       <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Run AI red-teaming scans in the cloud</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-ai-red-teaming-cloud</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">3deec82419948ebb3c81</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Network isolation for toolboxes</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox-network-isolation</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 23:16:00 GMT</pubDate>
-      <guid isPermaLink="false">29070a387024d40c402b</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Models sold directly by Azure</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">e9f01fa5dfa5c7daffb1</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Microsoft Foundry: what's new</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/whats-new-foundry</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">412cce045fa62d86a78a</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Claude models: current availability and limits</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">3ccce9de09e297c1f1e5</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Built-in evaluator catalog</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/built-in-evaluators</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">6cca0916f9e3acddab80</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>[Launched] Public Preview: Style and instruction control for HD V3 voices in Azure Speech in Foundry Tools</title>
-      <link>https://azure.microsoft.com/updates?id=581353</link>
-      <description>Azure Speech in Foundry Tools provides HD V3 voices with style and instruction control in public preview.Use supported controls to shape voice delivery for voice agents, narration, and other speech experiences.Learn more.</description>
-      <pubDate>Mon, 23 Nov 2026 21:12:25 GMT</pubDate>
-      <guid isPermaLink="false">8504ebded4f7283156eb</guid>
-      <category>published</category>
     </item>
   </channel>
 </rss>
