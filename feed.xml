@@ -4,7 +4,63 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:50:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:25:07 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: The official Foundry sample collection</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/eb2bf9fed2149ad798a817fa2a94e5691104226a</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 20:52:38 GMT</pubDate>
+      <guid isPermaLink="false">1a7690b1722557b4cdd4</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/528de2d24e7b50c5bd99d0fd866f49c582a13324</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 19:14:49 GMT</pubDate>
+      <guid isPermaLink="false">904c9c17e379525edf99</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/1807b4fd83fb0c412273337909a2e38368bb1984</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 19:24:04 GMT</pubDate>
+      <guid isPermaLink="false">75518b567898029f4c88</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/8e27f0fbd203362b30e97ebfd3d332758d6aa736</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 13:41:18 GMT</pubDate>
+      <guid isPermaLink="false">52e34738aadd638a1b63</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework .NET samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/7ed4f28e56281becf151df73ae5900962a6575f1</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 16:44:03 GMT</pubDate>
+      <guid isPermaLink="false">cd1462ae09a43dcba601</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Long-running agent reference</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 18:06:00 GMT</pubDate>
+      <guid isPermaLink="false">46f682e19fbd30a90fdc</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Foundry role-based access control</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 09 Dec 2026 18:06:00 GMT</pubDate>
+      <guid isPermaLink="false">b5c301ec1ddaf4798133</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>python-1.27.0</title>
       <link>https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0</link>
@@ -46,6 +102,14 @@
       <category>published</category>
     </item>
     <item>
+      <title>Documentation changed: The current azure.yaml agent contract</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 23:12:00 GMT</pubDate>
+      <guid isPermaLink="false">619d9c19c44cc1d2fa20</guid>
+      <category>updated</category>
+    </item>
+    <item>
       <title>Documentation changed: Set up agent tracing</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -54,27 +118,19 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Long-running agent reference</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
-      <guid isPermaLink="false">e42862ef0ef7b4504527</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Foundry role-based access control</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
-      <guid isPermaLink="false">f4a308032f32b6fb1ccd</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Foundry Agent Service overview</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/overview</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Tue, 08 Dec 2026 18:10:00 GMT</pubDate>
       <guid isPermaLink="false">b64264780260c4363186</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Agent-to-agent integration with A2A</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 08 Dec 2026 23:12:00 GMT</pubDate>
+      <guid isPermaLink="false">260ddddaca026570a43e</guid>
       <category>updated</category>
     </item>
     <item>
@@ -118,27 +174,11 @@
       <category>published</category>
     </item>
     <item>
-      <title>Documentation changed: The current azure.yaml agent contract</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
-      <guid isPermaLink="false">5aa46a4178f405f4389d</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Configure and use agent toolboxes</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
       <guid isPermaLink="false">288f0b5e47ac96dd8e32</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Agent-to-agent integration with A2A</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate>
-      <guid isPermaLink="false">e26f395fe257e3ca4175</guid>
       <category>updated</category>
     </item>
     <item>
@@ -444,46 +484,6 @@
       <pubDate>Tue, 24 Nov 2026 16:50:47 GMT</pubDate>
       <guid isPermaLink="false">5334006be9d5dde0364e</guid>
       <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry</title>
-      <link>https://azure.microsoft.com/updates?id=581323</link>
-      <description>Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to</description>
-      <pubDate>Tue, 24 Nov 2026 16:43:40 GMT</pubDate>
-      <guid isPermaLink="false">02911d9d5ba5e56d0195</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service</title>
-      <link>https://azure.microsoft.com/updates?id=581328</link>
-      <description>Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request</description>
-      <pubDate>Tue, 24 Nov 2026 16:42:20 GMT</pubDate>
-      <guid isPermaLink="false">f79685c5f7bc495e89fa</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools</title>
-      <link>https://azure.microsoft.com/updates?id=581318</link>
-      <description>Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with</description>
-      <pubDate>Tue, 24 Nov 2026 16:45:59 GMT</pubDate>
-      <guid isPermaLink="false">9f2573fb30ba8a370141</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>What’s new in Microsoft Foundry | Ignite 2026</title>
-      <link>https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026</link>
-      <description>Microsoft Foundry Ignite 2026 updates for agents, developer tools, models, training, enterprise context, and governance, with continuous improvement.</description>
-      <pubDate>Tue, 24 Nov 2026 16:00:51 GMT</pubDate>
-      <guid isPermaLink="false">13093ed3c26929bd6ea5</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Microsoft Foundry docs: What's new for August 2026 - Microsoft Foundry</title>
-      <link>https://learn.microsoft.com/azure/foundry/whats-new-foundry</link>
-      <description>Discover documentation and product updates in Microsoft Foundry for August 2026.</description>
-      <pubDate>Tue, 24 Nov 2026 15:07:00 GMT</pubDate>
-      <guid isPermaLink="false">f28ce18135c61a47626d</guid>
-      <category>updated</category>
     </item>
   </channel>
 </rss>
