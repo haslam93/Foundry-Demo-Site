@@ -1,6 +1,126 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "items": [
+    {
+      "id": "b4e365c741e2577aa55f",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T04:49:06Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Foundry Local runtime and Session API",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/foundry-local/commit/a4c4f444f2033cb8ce5790f16bb79a2ccf1aff31",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Local",
+        "Models",
+        "SDK"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "foundry-local",
+      "first_seen_at": "2026-12-12T22:30:07Z"
+    },
+    {
+      "id": "5a00f44ffd6af3567e57",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T08:48:06Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Agent Framework Python samples",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/agent-framework/commit/b9385bb774ec1d3a19d736606c38618cc4c75f21",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Agent Framework",
+        "Agents",
+        "Tools & MCP"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "framework-python",
+      "first_seen_at": "2026-12-12T22:30:07Z"
+    },
+    {
+      "id": "6696bd0a87780de66b49",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T01:05:00Z",
+      "date_kind": "updated",
+      "title": "Documentation changed: Migrate older hosted-agent preview deployments",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Hosted agents",
+        "Deployment",
+        "Security"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "hosted-migration",
+      "first_seen_at": "2026-12-12T22:30:07Z"
+    },
+    {
+      "id": "97475d84b159332ca2b1",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T01:05:00Z",
+      "date_kind": "updated",
+      "title": "Documentation changed: Hosted agents: direct-code deployment",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent-code",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Hosted agents",
+        "Deployment",
+        "Agent Framework"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "hosted-code",
+      "first_seen_at": "2026-12-12T22:30:07Z"
+    },
+    {
+      "id": "a5a7a470321ccb3d1c8c",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T01:05:00Z",
+      "date_kind": "updated",
+      "title": "Documentation changed: Foundry MCP server tool catalog",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/mcp/available-tools",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Tools & MCP",
+        "Deployment",
+        "Evaluation"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "foundry-mcp",
+      "first_seen_at": "2026-12-12T22:30:07Z"
+    },
+    {
+      "id": "04e353126f80d9dd9003",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T01:05:00Z",
+      "date_kind": "updated",
+      "title": "Documentation changed: Agent-to-agent integration with A2A",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Tools & MCP",
+        "Agents",
+        "Agent Framework"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "a2a",
+      "first_seen_at": "2026-12-12T22:30:07Z"
+    },
     {
       "id": "98fdc5b29b3454dfcde7",
       "date": "2026-12-11",
@@ -200,26 +320,6 @@
       "first_seen_at": "2026-12-11T23:45:55Z"
     },
     {
-      "id": "811d48ee3903a64eed04",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T23:13:00Z",
-      "date_kind": "updated",
-      "title": "Documentation changed: Agent-to-agent integration with A2A",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Tools & MCP",
-        "Agents",
-        "Agent Framework"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "a2a",
-      "first_seen_at": "2026-12-11T23:45:55Z"
-    },
-    {
       "id": "4bc7cbd8081b35f89734",
       "date": "2026-12-10",
       "published_at": "2026-12-10T21:41:43Z",
@@ -255,26 +355,6 @@
       ],
       "summary_kind": "change_detection",
       "resource_id": "foundry-local",
-      "first_seen_at": "2026-12-10T23:11:10Z"
-    },
-    {
-      "id": "46056f4e5151d69dc9e7",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10T18:05:00Z",
-      "date_kind": "updated",
-      "title": "Documentation changed: Migrate older hosted-agent preview deployments",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Hosted agents",
-        "Deployment",
-        "Security"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "hosted-migration",
       "first_seen_at": "2026-12-10T23:11:10Z"
     },
     {
@@ -741,26 +821,6 @@
       "first_seen_at": "2026-12-05T15:48:14Z"
     },
     {
-      "id": "b825b9dd35245f91fa2d",
-      "date": "2026-12-05",
-      "published_at": "2026-12-05T23:04:00Z",
-      "date_kind": "updated",
-      "title": "Documentation changed: Foundry MCP server tool catalog",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://learn.microsoft.com/en-us/azure/foundry/mcp/available-tools",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Tools & MCP",
-        "Deployment",
-        "Evaluation"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "foundry-mcp",
-      "first_seen_at": "2026-12-06T15:49:24Z"
-    },
-    {
       "id": "cf6595d13ccaca7a75ef",
       "date": "2026-12-05",
       "published_at": "2026-12-05T18:07:00Z",
@@ -1002,26 +1062,6 @@
       ],
       "summary_kind": "change_detection",
       "resource_id": "gateway-labs",
-      "first_seen_at": "2026-12-03T07:53:07Z"
-    },
-    {
-      "id": "c17aca821cdc87553868",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02T15:07:00Z",
-      "date_kind": "updated",
-      "title": "Documentation changed: Hosted agents: direct-code deployment",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent-code",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Hosted agents",
-        "Deployment",
-        "Agent Framework"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "hosted-code",
       "first_seen_at": "2026-12-03T07:53:07Z"
     },
     {
@@ -4697,50 +4737,10 @@
       "summary_kind": "change_detection",
       "resource_id": "hosted-samples",
       "first_seen_at": "2026-10-23T11:50:54Z"
-    },
-    {
-      "id": "78f5cf31186b49fffa17",
-      "date": "2026-10-22",
-      "published_at": "2026-10-22T11:18:35Z",
-      "date_kind": "updated",
-      "title": "Sample changed: Agent Framework: source and release notes",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://github.com/microsoft/agent-framework/commit/10f7f989fba24087864d1d9e00def83fafb0abd0",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Agent Framework",
-        "SDK",
-        "Agents"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "framework-repo",
-      "first_seen_at": "2026-10-22T12:06:59Z"
-    },
-    {
-      "id": "4867412684d9b7fdafd7",
-      "date": "2026-10-22",
-      "published_at": "2026-10-22T10:47:53Z",
-      "date_kind": "updated",
-      "title": "Sample changed: Agent Framework Python samples",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://github.com/microsoft/agent-framework/commit/c7394476bffb5cf8b4ba84a2903f234d8f18a5ac",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Agent Framework",
-        "Agents",
-        "Tools & MCP"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "framework-python",
-      "first_seen_at": "2026-10-22T12:06:59Z"
     }
   ],
   "schema_version": 3,
-  "last_checked": "2026-12-11T23:45:55Z",
+  "last_checked": "2026-12-12T22:30:07Z",
   "item_count": 240,
   "sources": [
     {
@@ -4749,8 +4749,8 @@
       "kind": "Release status",
       "url": "https://azure.microsoft.com/updates/?products=ai-foundry",
       "authority": "Availability announcements",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
       "items_seen": 31,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4761,8 +4761,8 @@
       "kind": "What's new",
       "url": "https://learn.microsoft.com/azure/foundry/whats-new-foundry",
       "authority": "Current product guidance, not a release feed",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
       "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4773,8 +4773,8 @@
       "kind": "Announcements",
       "url": "https://devblogs.microsoft.com/foundry/",
       "authority": "Launch context",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
       "items_seen": 10,
       "status": "ok",
       "latest_published": "2026-12-11"
@@ -4785,9 +4785,9 @@
       "kind": "SDK releases",
       "url": "https://github.com/microsoft/agent-framework/releases",
       "authority": "Repository release channel; not feature GA status",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
-      "items_seen": 26,
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
+      "items_seen": 25,
       "status": "ok",
       "latest_published": "2026-12-08"
     },
@@ -4797,8 +4797,8 @@
       "kind": "Runtime releases",
       "url": "https://github.com/microsoft/Foundry-Local/releases",
       "authority": "Repository release channel",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
       "items_seen": 13,
       "status": "ok",
       "latest_published": "2026-11-17"
@@ -4809,8 +4809,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-projects/",
       "authority": "Published package versions; individual APIs may be preview",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
       "items_seen": 9,
       "status": "ok",
       "latest_published": "2026-12-10"
@@ -4821,8 +4821,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-evaluation/",
       "authority": "Published package versions; individual evaluators may be preview",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
       "items_seen": 8,
       "status": "ok",
       "latest_published": "2026-11-12"
@@ -4833,14 +4833,14 @@
       "kind": "Source changes",
       "url": "https://learn.microsoft.com/azure/foundry/",
       "authority": "Documentation edits and commits, not product launches",
-      "checked_at": "2026-12-11T23:45:55Z",
-      "last_success_at": "2026-12-11T23:45:55Z",
-      "items_seen": 10,
+      "checked_at": "2026-12-12T22:30:07Z",
+      "last_success_at": "2026-12-12T22:30:07Z",
+      "items_seen": 7,
       "status": "ok",
-      "latest_published": "2026-12-11"
+      "latest_published": "2026-12-12"
     }
   ],
-  "last_content_change_at": "2026-12-11T23:45:55Z",
+  "last_content_change_at": "2026-12-12T22:30:07Z",
   "refresh_interval_hours": 24,
   "stale_after_hours": 48,
   "releases": [
