@@ -4,7 +4,15 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 22:30:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:58:30 GMT</lastBuildDate>
+    <item>
+      <title>Documentation changed: Configure Foundry guardrails and controls</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sun, 13 Dec 2026 18:07:00 GMT</pubDate>
+      <guid isPermaLink="false">d024d6c8d625c882eb96</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry Local runtime and Session API</title>
       <link>https://github.com/microsoft/foundry-local/commit/a4c4f444f2033cb8ce5790f16bb79a2ccf1aff31</link>
@@ -51,6 +59,14 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Sat, 12 Dec 2026 01:05:00 GMT</pubDate>
       <guid isPermaLink="false">04e353126f80d9dd9003</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Agent networking architecture deep dive</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 12 Dec 2026 23:04:00 GMT</pubDate>
+      <guid isPermaLink="false">18d61904508b0fe5e2df</guid>
       <category>updated</category>
     </item>
     <item>
@@ -155,14 +171,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Thu, 10 Dec 2026 01:05:00 GMT</pubDate>
       <guid isPermaLink="false">81a6c17a84f02db4b755</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Configure Foundry guardrails and controls</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Thu, 10 Dec 2026 18:05:00 GMT</pubDate>
-      <guid isPermaLink="false">7d3916afa782a1853d0c</guid>
       <category>updated</category>
     </item>
     <item>
@@ -331,14 +339,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Sat, 05 Dec 2026 00:13:05 GMT</pubDate>
       <guid isPermaLink="false">48d7fcdecb741064cea8</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Agent networking architecture deep dive</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Sat, 05 Dec 2026 18:07:00 GMT</pubDate>
-      <guid isPermaLink="false">cf6595d13ccaca7a75ef</guid>
       <category>updated</category>
     </item>
     <item>

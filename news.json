@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "items": [
+    {
+      "id": "d024d6c8d625c882eb96",
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T18:07:00Z",
+      "date_kind": "updated",
+      "title": "Documentation changed: Configure Foundry guardrails and controls",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Security",
+        "Evaluation",
+        "Agents"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "guardrails",
+      "first_seen_at": "2026-12-13T21:58:30Z"
+    },
     {
       "id": "b4e365c741e2577aa55f",
       "date": "2026-12-12",
@@ -120,6 +140,26 @@
       "summary_kind": "change_detection",
       "resource_id": "a2a",
       "first_seen_at": "2026-12-12T22:30:07Z"
+    },
+    {
+      "id": "18d61904508b0fe5e2df",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T23:04:00Z",
+      "date_kind": "updated",
+      "title": "Documentation changed: Agent networking architecture deep dive",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Security",
+        "Hosted agents",
+        "Deployment"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "networking-deep-dive",
+      "first_seen_at": "2026-12-13T21:58:30Z"
     },
     {
       "id": "98fdc5b29b3454dfcde7",
@@ -375,26 +415,6 @@
       ],
       "summary_kind": "change_detection",
       "resource_id": "hosted-cicd",
-      "first_seen_at": "2026-12-10T23:11:10Z"
-    },
-    {
-      "id": "7d3916afa782a1853d0c",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10T18:05:00Z",
-      "date_kind": "updated",
-      "title": "Documentation changed: Configure Foundry guardrails and controls",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Security",
-        "Evaluation",
-        "Agents"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "guardrails",
       "first_seen_at": "2026-12-10T23:11:10Z"
     },
     {
@@ -819,26 +839,6 @@
       "summary_kind": "change_detection",
       "resource_id": "foundry-samples",
       "first_seen_at": "2026-12-05T15:48:14Z"
-    },
-    {
-      "id": "cf6595d13ccaca7a75ef",
-      "date": "2026-12-05",
-      "published_at": "2026-12-05T18:07:00Z",
-      "date_kind": "updated",
-      "title": "Documentation changed: Agent networking architecture deep dive",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Security",
-        "Hosted agents",
-        "Deployment"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "networking-deep-dive",
-      "first_seen_at": "2026-12-06T15:49:24Z"
     },
     {
       "id": "9a2e5a493abd7462a6ba",
@@ -4740,7 +4740,7 @@
     }
   ],
   "schema_version": 3,
-  "last_checked": "2026-12-12T22:30:07Z",
+  "last_checked": "2026-12-13T21:58:30Z",
   "item_count": 240,
   "sources": [
     {
@@ -4749,8 +4749,8 @@
       "kind": "Release status",
       "url": "https://azure.microsoft.com/updates/?products=ai-foundry",
       "authority": "Availability announcements",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 31,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4761,8 +4761,8 @@
       "kind": "What's new",
       "url": "https://learn.microsoft.com/azure/foundry/whats-new-foundry",
       "authority": "Current product guidance, not a release feed",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4773,8 +4773,8 @@
       "kind": "Announcements",
       "url": "https://devblogs.microsoft.com/foundry/",
       "authority": "Launch context",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 10,
       "status": "ok",
       "latest_published": "2026-12-11"
@@ -4785,8 +4785,8 @@
       "kind": "SDK releases",
       "url": "https://github.com/microsoft/agent-framework/releases",
       "authority": "Repository release channel; not feature GA status",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 25,
       "status": "ok",
       "latest_published": "2026-12-08"
@@ -4797,8 +4797,8 @@
       "kind": "Runtime releases",
       "url": "https://github.com/microsoft/Foundry-Local/releases",
       "authority": "Repository release channel",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 13,
       "status": "ok",
       "latest_published": "2026-11-17"
@@ -4809,8 +4809,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-projects/",
       "authority": "Published package versions; individual APIs may be preview",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 9,
       "status": "ok",
       "latest_published": "2026-12-10"
@@ -4821,8 +4821,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-evaluation/",
       "authority": "Published package versions; individual evaluators may be preview",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
       "items_seen": 8,
       "status": "ok",
       "latest_published": "2026-11-12"
@@ -4833,14 +4833,14 @@
       "kind": "Source changes",
       "url": "https://learn.microsoft.com/azure/foundry/",
       "authority": "Documentation edits and commits, not product launches",
-      "checked_at": "2026-12-12T22:30:07Z",
-      "last_success_at": "2026-12-12T22:30:07Z",
-      "items_seen": 7,
+      "checked_at": "2026-12-13T21:58:30Z",
+      "last_success_at": "2026-12-13T21:58:30Z",
+      "items_seen": 2,
       "status": "ok",
-      "latest_published": "2026-12-12"
+      "latest_published": "2026-12-13"
     }
   ],
-  "last_content_change_at": "2026-12-12T22:30:07Z",
+  "last_content_change_at": "2026-12-13T21:58:30Z",
   "refresh_interval_hours": 24,
   "stale_after_hours": 48,
   "releases": [
