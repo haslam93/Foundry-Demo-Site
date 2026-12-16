@@ -4,7 +4,15 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 02:29:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:25:49 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/3a3e3137b454fbf08c73897dc1b23f67b40e0ca9</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 16 Dec 2026 17:01:24 GMT</pubDate>
+      <guid isPermaLink="false">b24d046a5aabdb409ec4</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Microsoft Foundry docs: What's new for August 2026 - Microsoft Foundry</title>
       <link>https://learn.microsoft.com/azure/foundry/whats-new-foundry</link>
@@ -475,14 +483,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Mon, 07 Dec 2026 10:45:51 GMT</pubDate>
       <guid isPermaLink="false">eeb6006571c17dde9c6b</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework Python samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/557dc618d1783220afa2a0411019ac75edd06d32</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 07 Dec 2026 14:09:04 GMT</pubDate>
-      <guid isPermaLink="false">faed4011375578a3c83f</guid>
       <category>updated</category>
     </item>
   </channel>

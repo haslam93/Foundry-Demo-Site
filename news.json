@@ -2,6 +2,26 @@
   "last_updated": "2026-12-16",
   "items": [
     {
+      "id": "b24d046a5aabdb409ec4",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T17:01:24Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Agent Framework: source and release notes",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/agent-framework/commit/3a3e3137b454fbf08c73897dc1b23f67b40e0ca9",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Agent Framework",
+        "SDK",
+        "Agents"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "framework-repo",
+      "first_seen_at": "2026-12-16T17:25:49Z"
+    },
+    {
       "id": "9b7c4c7cce15fc581a2b",
       "date": "2026-12-16",
       "published_at": "2026-12-16T01:08:00Z",
@@ -4704,28 +4724,10 @@
       "release_channel": "stable",
       "component": "Agent Framework / .NET",
       "first_seen_at": "2026-10-24T11:18:12Z"
-    },
-    {
-      "id": "fcd07f14a2270f26179f",
-      "date": "2026-10-23",
-      "published_at": "2026-10-23T23:33:57Z",
-      "date_kind": "published",
-      "title": "azure-ai-evaluation 1.18.10",
-      "summary": "Python package 1.18.10 was published to PyPI (stable channel). Review the package's changelog and migration guidance before upgrading; package stability does not establish feature availability.",
-      "url": "https://pypi.org/project/azure-ai-evaluation/1.18.10",
-      "source": "evaluation-sdk",
-      "source_label": "Azure AI Evaluation SDK",
-      "tags": [
-        "SDK",
-        "Evaluation"
-      ],
-      "summary_kind": "package_metadata",
-      "release_channel": "stable",
-      "first_seen_at": "2026-10-24T11:18:12Z"
     }
   ],
   "schema_version": 3,
-  "last_checked": "2026-12-16T02:29:06Z",
+  "last_checked": "2026-12-16T17:25:49Z",
   "item_count": 240,
   "sources": [
     {
@@ -4734,8 +4736,8 @@
       "kind": "Release status",
       "url": "https://azure.microsoft.com/updates/?products=ai-foundry",
       "authority": "Availability announcements",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
       "items_seen": 31,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4746,8 +4748,8 @@
       "kind": "What's new",
       "url": "https://learn.microsoft.com/azure/foundry/whats-new-foundry",
       "authority": "Current product guidance, not a release feed",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
       "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4758,8 +4760,8 @@
       "kind": "Announcements",
       "url": "https://devblogs.microsoft.com/foundry/",
       "authority": "Launch context",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
       "items_seen": 10,
       "status": "ok",
       "latest_published": "2026-12-15"
@@ -4770,9 +4772,9 @@
       "kind": "SDK releases",
       "url": "https://github.com/microsoft/agent-framework/releases",
       "authority": "Repository release channel; not feature GA status",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
-      "items_seen": 26,
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
+      "items_seen": 25,
       "status": "ok",
       "latest_published": "2026-12-15"
     },
@@ -4782,8 +4784,8 @@
       "kind": "Runtime releases",
       "url": "https://github.com/microsoft/Foundry-Local/releases",
       "authority": "Repository release channel",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
       "items_seen": 13,
       "status": "ok",
       "latest_published": "2026-11-17"
@@ -4794,8 +4796,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-projects/",
       "authority": "Published package versions; individual APIs may be preview",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
       "items_seen": 9,
       "status": "ok",
       "latest_published": "2026-12-10"
@@ -4806,8 +4808,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-evaluation/",
       "authority": "Published package versions; individual evaluators may be preview",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
       "items_seen": 8,
       "status": "ok",
       "latest_published": "2026-11-12"
@@ -4818,14 +4820,14 @@
       "kind": "Source changes",
       "url": "https://learn.microsoft.com/azure/foundry/",
       "authority": "Documentation edits and commits, not product launches",
-      "checked_at": "2026-12-16T02:29:06Z",
-      "last_success_at": "2026-12-16T02:29:06Z",
-      "items_seen": 28,
+      "checked_at": "2026-12-16T17:25:49Z",
+      "last_success_at": "2026-12-16T17:25:49Z",
+      "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-12-16"
     }
   ],
-  "last_content_change_at": "2026-12-16T02:29:06Z",
+  "last_content_change_at": "2026-12-16T17:25:49Z",
   "refresh_interval_hours": 24,
   "stale_after_hours": 48,
   "releases": [
