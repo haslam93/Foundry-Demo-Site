@@ -4,7 +4,79 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 17:25:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:31:15 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Microsoft Foundry baseline implementation</title>
+      <link>https://github.com/Azure-Samples/microsoft-foundry-baseline/commit/6603d59bfadb4a11f79495390c952934ea3e0ff6</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 13:18:24 GMT</pubDate>
+      <guid isPermaLink="false">d546cda05ba9f32b5973</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/3504ecb00649f2b1eadc02034da1e1f755f8543e</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 08:07:31 GMT</pubDate>
+      <guid isPermaLink="false">7d335ead132d78fc85ed</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/b14ca6d194799e7cc1e3b7bc425fbfa0e87d0aa3</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 10:15:08 GMT</pubDate>
+      <guid isPermaLink="false">53e2b69b06b426bfa578</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/d0e95722327d4824a864683d729e7683bb09b3bc</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 09:29:38 GMT</pubDate>
+      <guid isPermaLink="false">383b22c483f321367833</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: The current azure.yaml agent contract</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 01:05:00 GMT</pubDate>
+      <guid isPermaLink="false">786a170be937b1aee080</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Set up agent tracing</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 01:05:00 GMT</pubDate>
+      <guid isPermaLink="false">1bf608709e81cf58ad75</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Hosted agents: direct-code deployment</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent-code</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 01:05:00 GMT</pubDate>
+      <guid isPermaLink="false">7004b006c6628ef97703</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Agent networking architecture deep dive</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 01:05:00 GMT</pubDate>
+      <guid isPermaLink="false">f92debf688f88f54cc9d</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>azure-ai-projects 2.12.1</title>
+      <link>https://pypi.org/project/azure-ai-projects/2.12.1</link>
+      <description>Python package 2.12.1 was published to PyPI (stable channel). Review the package's changelog and migration guidance before upgrading; package stability does not establish feature availability.</description>
+      <pubDate>Wed, 16 Dec 2026 22:25:33 GMT</pubDate>
+      <guid isPermaLink="false">ff296ec0ff6e1b81b6d1</guid>
+      <category>published</category>
+    </item>
     <item>
       <title>Sample changed: Agent Framework: source and release notes</title>
       <link>https://github.com/microsoft/agent-framework/commit/3a3e3137b454fbf08c73897dc1b23f67b40e0ca9</link>
@@ -27,22 +99,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
       <guid isPermaLink="false">84c7189f15e61cc84e44</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: The current azure.yaml agent contract</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
-      <guid isPermaLink="false">8dac5f7a9f52dabd363c</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Set up agent tracing</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
-      <guid isPermaLink="false">b2b5ea93d76032789fb2</guid>
       <category>updated</category>
     </item>
     <item>
@@ -99,14 +155,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
       <guid isPermaLink="false">fe9108611c1aa06f8d0c</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Hosted agents: direct-code deployment</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent-code</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
-      <guid isPermaLink="false">4bdfd65fca75c485d110</guid>
       <category>updated</category>
     </item>
     <item>
@@ -211,14 +259,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
       <guid isPermaLink="false">c287d5fcc6e497f9de9c</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: Agent networking architecture deep dive</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
-      <guid isPermaLink="false">140862dc24fea08246a8</guid>
       <category>updated</category>
     </item>
     <item>
@@ -444,46 +484,6 @@
       <pubDate>Tue, 08 Dec 2026 15:16:29 GMT</pubDate>
       <guid isPermaLink="false">486c63b5a4b1fe919c9d</guid>
       <category>published</category>
-    </item>
-    <item>
-      <title>dotnet-1.29.0</title>
-      <link>https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0</link>
-      <description>[1.29.0] - 2026-12-07 Added Microsoft.Agents.AI: Opt in to saving the user message and partial assistant reply when streaming is cancelled. Set PersistPartialMessagesOnCancellation for the agent or override it for one run (9790 by @marcominerva). Microsoft.Agents.AI.Workflows: Workflow agents expose...</description>
-      <pubDate>Tue, 08 Dec 2026 13:31:11 GMT</pubDate>
-      <guid isPermaLink="false">b8a0072c259b3ffb59fc</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework: source and release notes</title>
-      <link>https://github.com/microsoft/agent-framework/commit/f862651e605ec254eb2387b2ddfff46343235a29</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 08 Dec 2026 16:19:24 GMT</pubDate>
-      <guid isPermaLink="false">3dad52bd435fbbfeafa4</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework Python samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/f23e1010867dc3238f92503dcbc8df1071a46c83</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 08 Dec 2026 11:47:45 GMT</pubDate>
-      <guid isPermaLink="false">255c378647f9af8e592a</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Foundry hosted agents: run coding harnesses like OpenCode and Pi</title>
-      <link>https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents</link>
-      <description>Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026.</description>
-      <pubDate>Tue, 08 Dec 2026 14:34:28 GMT</pubDate>
-      <guid isPermaLink="false">cc8ee2b5300d424f9499</guid>
-      <category>published</category>
-    </item>
-    <item>
-      <title>Sample changed: Foundry hosted-agent examples</title>
-      <link>https://github.com/microsoft-foundry/foundry-samples/commit/34a6cdbc803d7da90596064baec149593669a427</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 07 Dec 2026 10:45:51 GMT</pubDate>
-      <guid isPermaLink="false">eeb6006571c17dde9c6b</guid>
-      <category>updated</category>
     </item>
   </channel>
 </rss>
