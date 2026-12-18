@@ -4,7 +4,23 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:31:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:04:01 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/93031b153f84c821a20ffad0565a7d36f59fe65a</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 18 Dec 2026 04:23:15 GMT</pubDate>
+      <guid isPermaLink="false">2fd9fa75ccf503f34d57</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/d345519ff78b8b4e16bad56ee0f35b1b45dc7add</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 18 Dec 2026 10:16:30 GMT</pubDate>
+      <guid isPermaLink="false">0adeabd275305c64ae62</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Microsoft Foundry baseline implementation</title>
       <link>https://github.com/Azure-Samples/microsoft-foundry-baseline/commit/6603d59bfadb4a11f79495390c952934ea3e0ff6</link>
@@ -38,6 +54,14 @@
       <category>updated</category>
     </item>
     <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/e48a96ed0026881e20c1cace1cf514922aca7390</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 17 Dec 2026 20:48:49 GMT</pubDate>
+      <guid isPermaLink="false">88c6ad19af041d1028d8</guid>
+      <category>updated</category>
+    </item>
+    <item>
       <title>Documentation changed: The current azure.yaml agent contract</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -57,7 +81,7 @@
       <title>Documentation changed: Hosted agents: direct-code deployment</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/deploy-hosted-agent-code</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Thu, 17 Dec 2026 01:05:00 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:10:00 GMT</pubDate>
       <guid isPermaLink="false">7004b006c6628ef97703</guid>
       <category>updated</category>
     </item>
@@ -460,30 +484,6 @@
       <pubDate>Wed, 09 Dec 2026 19:24:04 GMT</pubDate>
       <guid isPermaLink="false">75518b567898029f4c88</guid>
       <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework Python samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/8e27f0fbd203362b30e97ebfd3d332758d6aa736</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 09 Dec 2026 13:41:18 GMT</pubDate>
-      <guid isPermaLink="false">52e34738aadd638a1b63</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework .NET samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/7ed4f28e56281becf151df73ae5900962a6575f1</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 09 Dec 2026 16:44:03 GMT</pubDate>
-      <guid isPermaLink="false">cd1462ae09a43dcba601</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>python-1.27.0</title>
-      <link>https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0</link>
-      <description>Added - agent-framework-core, agent-framework-hyperlight, agent-framework-monty: Preserve MCP server information-flow labels on generated tool results and retain restrictions across retries, persistence, and replay (9879) - samples: Add a Freehand-inspired harness example (10631) Changed -...</description>
-      <pubDate>Tue, 08 Dec 2026 15:16:29 GMT</pubDate>
-      <guid isPermaLink="false">486c63b5a4b1fe919c9d</guid>
-      <category>published</category>
     </item>
   </channel>
 </rss>
