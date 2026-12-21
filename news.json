@@ -1,6 +1,46 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "items": [
+    {
+      "id": "30d37fc6ec2a8cd63ec3",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T05:35:35Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Foundry hosted-agent examples",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft-foundry/foundry-samples/commit/b46ae5b9e1ed871da02434f1629d34ceaa582e5a",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Hosted agents",
+        "Agent Framework",
+        "Deployment"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "hosted-samples",
+      "first_seen_at": "2026-12-21T15:50:56Z"
+    },
+    {
+      "id": "24988136d663bb463fea",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21T15:20:33Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Agent Framework: source and release notes",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/agent-framework/commit/968a2c860f7b8e70fe06dd0a30f93f897644bf03",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Agent Framework",
+        "SDK",
+        "Agents"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "framework-repo",
+      "first_seen_at": "2026-12-21T15:50:56Z"
+    },
     {
       "id": "fa878419619a28ecab1f",
       "date": "2026-12-19",
@@ -4688,49 +4728,10 @@
       "summary_kind": "change_detection",
       "resource_id": "framework-overview",
       "first_seen_at": "2026-10-29T13:21:44Z"
-    },
-    {
-      "id": "729243aee2a4d383c6a5",
-      "date": "2026-10-27",
-      "published_at": "2026-10-27T17:19:43Z",
-      "date_kind": "published",
-      "title": "[Launched] Generally Available: Cost management and tagging for Claude models in Microsoft Foundry",
-      "summary": "Microsoft Foundry now brings Claude models into Azure Cost Management alongside the rest of your Foundry spend, generally available. Until now, Claude charges appeared under SaaS rather than under the Foundry resource used to deploy them, and Claude deplo",
-      "url": "https://azure.microsoft.com/updates?id=577260",
-      "source": "azure-updates",
-      "source_label": "Azure Updates",
-      "tags": [
-        "GA",
-        "Deployment",
-        "Models"
-      ],
-      "summary_kind": "source_excerpt",
-      "first_seen_at": "2026-10-28T13:14:11Z"
-    },
-    {
-      "id": "6bcba041893560626a95",
-      "date": "2026-10-27",
-      "published_at": "2026-10-27T21:04:36Z",
-      "date_kind": "updated",
-      "title": "Sample changed: The official Foundry sample collection",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://github.com/microsoft-foundry/foundry-samples/commit/f92c63ffabb518e97ef5ccc4ba674d25e46f9cce",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Platform",
-        "Models",
-        "Agents",
-        "Deployment"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "foundry-samples",
-      "first_seen_at": "2026-10-28T13:14:11Z"
     }
   ],
   "schema_version": 3,
-  "last_checked": "2026-12-20T12:40:24Z",
+  "last_checked": "2026-12-21T15:50:56Z",
   "item_count": 240,
   "sources": [
     {
@@ -4739,8 +4740,8 @@
       "kind": "Release status",
       "url": "https://azure.microsoft.com/updates/?products=ai-foundry",
       "authority": "Availability announcements",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
       "items_seen": 31,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4751,8 +4752,8 @@
       "kind": "What's new",
       "url": "https://learn.microsoft.com/azure/foundry/whats-new-foundry",
       "authority": "Current product guidance, not a release feed",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
       "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4763,8 +4764,8 @@
       "kind": "Announcements",
       "url": "https://devblogs.microsoft.com/foundry/",
       "authority": "Launch context",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
       "items_seen": 10,
       "status": "ok",
       "latest_published": "2026-12-15"
@@ -4775,9 +4776,9 @@
       "kind": "SDK releases",
       "url": "https://github.com/microsoft/agent-framework/releases",
       "authority": "Repository release channel; not feature GA status",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
-      "items_seen": 25,
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
+      "items_seen": 24,
       "status": "ok",
       "latest_published": "2026-12-18"
     },
@@ -4787,8 +4788,8 @@
       "kind": "Runtime releases",
       "url": "https://github.com/microsoft/Foundry-Local/releases",
       "authority": "Repository release channel",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
       "items_seen": 13,
       "status": "ok",
       "latest_published": "2026-11-17"
@@ -4799,8 +4800,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-projects/",
       "authority": "Published package versions; individual APIs may be preview",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
       "items_seen": 9,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4811,8 +4812,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-evaluation/",
       "authority": "Published package versions; individual evaluators may be preview",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
       "items_seen": 8,
       "status": "ok",
       "latest_published": "2026-11-12"
@@ -4823,13 +4824,14 @@
       "kind": "Source changes",
       "url": "https://learn.microsoft.com/azure/foundry/",
       "authority": "Documentation edits and commits, not product launches",
-      "checked_at": "2026-12-20T12:40:24Z",
-      "last_success_at": "2026-12-20T12:40:24Z",
-      "items_seen": 0,
-      "status": "ok"
+      "checked_at": "2026-12-21T15:50:56Z",
+      "last_success_at": "2026-12-21T15:50:56Z",
+      "items_seen": 3,
+      "status": "ok",
+      "latest_published": "2026-12-21"
     }
   ],
-  "last_content_change_at": "2026-12-19T12:34:31Z",
+  "last_content_change_at": "2026-12-21T15:50:56Z",
   "refresh_interval_hours": 24,
   "stale_after_hours": 48,
   "releases": [

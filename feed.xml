@@ -4,7 +4,23 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 12:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:50:56 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/b46ae5b9e1ed871da02434f1629d34ceaa582e5a</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 21 Dec 2026 05:35:35 GMT</pubDate>
+      <guid isPermaLink="false">30d37fc6ec2a8cd63ec3</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/968a2c860f7b8e70fe06dd0a30f93f897644bf03</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 21 Dec 2026 15:20:33 GMT</pubDate>
+      <guid isPermaLink="false">24988136d663bb463fea</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: The official Foundry sample collection</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/694aa16cc9732093099ae5abe047e27f79c0d92e</link>
@@ -468,22 +484,6 @@
       <pubDate>Fri, 11 Dec 2026 16:46:26 GMT</pubDate>
       <guid isPermaLink="false">cf36de5f20f10cf3e07d</guid>
       <category>updated</category>
-    </item>
-    <item>
-      <title>Documentation changed: LLM token-limit policy reference</title>
-      <link>https://learn.microsoft.com/en-us/azure/api-management/llm-token-limit-policy</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 11 Dec 2026 18:24:00 GMT</pubDate>
-      <guid isPermaLink="false">b0b08a67d57711d7ff0b</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>azure-ai-projects 2.12.0</title>
-      <link>https://pypi.org/project/azure-ai-projects/2.12.0</link>
-      <description>Python package 2.12.0 was published to PyPI (stable channel). Review the package's changelog and migration guidance before upgrading; package stability does not establish feature availability.</description>
-      <pubDate>Thu, 10 Dec 2026 21:41:43 GMT</pubDate>
-      <guid isPermaLink="false">4bc7cbd8081b35f89734</guid>
-      <category>published</category>
     </item>
   </channel>
 </rss>
