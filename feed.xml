@@ -4,7 +4,23 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 15:50:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:24:17 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/88729d176db386f94617669a0dff48f9ba69f322</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 22 Dec 2026 10:06:09 GMT</pubDate>
+      <guid isPermaLink="false">94b26677a4bfb4a3b71b</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Documentation changed: Built-in evaluator catalog</title>
+      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/built-in-evaluators</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Tue, 22 Dec 2026 05:04:00 GMT</pubDate>
+      <guid isPermaLink="false">b16041b15261f5bef994</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/b46ae5b9e1ed871da02434f1629d34ceaa582e5a</link>
@@ -19,6 +35,14 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Mon, 21 Dec 2026 15:20:33 GMT</pubDate>
       <guid isPermaLink="false">24988136d663bb463fea</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/7e23e3f1c7e8ef2f19169da71cc72cba02974731</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Mon, 21 Dec 2026 19:41:18 GMT</pubDate>
+      <guid isPermaLink="false">596db6648cb51e5e5b66</guid>
       <category>updated</category>
     </item>
     <item>
@@ -92,6 +116,14 @@
       <pubDate>Fri, 18 Dec 2026 18:11:00 GMT</pubDate>
       <guid isPermaLink="false">0af883405ca4abae0485</guid>
       <category>updated</category>
+    </item>
+    <item>
+      <title>Disable Preview Features on the Foundry Project API</title>
+      <link>https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api</link>
+      <description>Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn&amp;8217;t enough. Applications can still call preview APIs through SDKs, REST clients, or...</description>
+      <pubDate>Fri, 18 Dec 2026 23:55:03 GMT</pubDate>
+      <guid isPermaLink="false">ef8fa0db07f6e97db9c4</guid>
+      <category>published</category>
     </item>
     <item>
       <title>Sample changed: Microsoft Foundry baseline implementation</title>
@@ -318,14 +350,6 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Documentation changed: Built-in evaluator catalog</title>
-      <link>https://learn.microsoft.com/en-us/azure/foundry/concepts/built-in-evaluators</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Wed, 16 Dec 2026 01:08:00 GMT</pubDate>
-      <guid isPermaLink="false">8fc525b3e78080a1518b</guid>
-      <category>updated</category>
-    </item>
-    <item>
       <title>Documentation changed: Agent-to-agent integration with A2A</title>
       <link>https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/agent-to-agent</link>
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
@@ -366,11 +390,11 @@
       <category>updated</category>
     </item>
     <item>
-      <title>Foundry Local and ONNX Runtime repository update</title>
+      <title>Foundry Local, ONNX Runtime, and Olive repository update</title>
       <link>https://devblogs.microsoft.com/foundry/foundry-local-repository-update</link>
       <description>Foundry Local and ONNX Runtime repositories are restored.</description>
       <pubDate>Tue, 15 Dec 2026 02:05:21 GMT</pubDate>
-      <guid isPermaLink="false">19038744becb6d6657e1</guid>
+      <guid isPermaLink="false">ac727d9f9fbafe00e2aa</guid>
       <category>published</category>
     </item>
     <item>
@@ -459,30 +483,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Fri, 11 Dec 2026 20:10:59 GMT</pubDate>
       <guid isPermaLink="false">0c9dcb9da85f9d58c7eb</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework: source and release notes</title>
-      <link>https://github.com/microsoft/agent-framework/commit/c2c50d64f3f80dc762b71b8ff0216d57470407ef</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 11 Dec 2026 21:32:57 GMT</pubDate>
-      <guid isPermaLink="false">6e2f92aeeddca2b186a4</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework Python samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/bbde7d6d4fcd34b7edc381769f76716bfeed2f5d</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 11 Dec 2026 09:23:52 GMT</pubDate>
-      <guid isPermaLink="false">73ddbaf495b76a79923f</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework .NET samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/27bbfadc0f943a6bf7c9fd3a37df47840358f513</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 11 Dec 2026 16:46:26 GMT</pubDate>
-      <guid isPermaLink="false">cf36de5f20f10cf3e07d</guid>
       <category>updated</category>
     </item>
   </channel>
