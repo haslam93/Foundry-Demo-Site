@@ -4,7 +4,15 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 14:24:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:05:33 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/00aa70bfcca1c87d320beb476d4efe5144766473</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 23 Dec 2026 09:33:09 GMT</pubDate>
+      <guid isPermaLink="false">04c76f67071f865693dd</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/88729d176db386f94617669a0dff48f9ba69f322</link>
@@ -475,14 +483,6 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Fri, 11 Dec 2026 15:57:55 GMT</pubDate>
       <guid isPermaLink="false">f2354c99a8f8e52cf7c2</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Foundry Local runtime and Session API</title>
-      <link>https://github.com/microsoft/foundry-local/commit/21f26b9c7ba163f27002e58d809bac301094a7af</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 11 Dec 2026 20:10:59 GMT</pubDate>
-      <guid isPermaLink="false">0c9dcb9da85f9d58c7eb</guid>
       <category>updated</category>
     </item>
   </channel>
