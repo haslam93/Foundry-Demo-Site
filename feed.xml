@@ -4,7 +4,15 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 14:05:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:08:04 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/7e549793016a442613fc07f5850c8ee99ab4f9bf</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 24 Dec 2026 11:43:02 GMT</pubDate>
+      <guid isPermaLink="false">e2bc755ef6b88e24378e</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/00aa70bfcca1c87d320beb476d4efe5144766473</link>
@@ -476,14 +484,6 @@
       <pubDate>Fri, 11 Dec 2026 17:05:24 GMT</pubDate>
       <guid isPermaLink="false">98fdc5b29b3454dfcde7</guid>
       <category>published</category>
-    </item>
-    <item>
-      <title>Sample changed: The official Foundry sample collection</title>
-      <link>https://github.com/microsoft-foundry/foundry-samples/commit/ccdca55ace2625801e60eb3ecc9f699895aa6f19</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Fri, 11 Dec 2026 15:57:55 GMT</pubDate>
-      <guid isPermaLink="false">f2354c99a8f8e52cf7c2</guid>
-      <category>updated</category>
     </item>
   </channel>
 </rss>
