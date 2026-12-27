@@ -4,7 +4,15 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 13:29:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:41:53 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/e643cf85e1feca440ffecc48569489da0855e018</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Sat, 26 Dec 2026 15:11:09 GMT</pubDate>
+      <guid isPermaLink="false">0282727429ec309d6ef8</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/7e549793016a442613fc07f5850c8ee99ab4f9bf</link>
@@ -476,14 +484,6 @@
       <pubDate>Sat, 12 Dec 2026 08:48:06 GMT</pubDate>
       <guid isPermaLink="false">5a00f44ffd6af3567e57</guid>
       <category>updated</category>
-    </item>
-    <item>
-      <title>Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding</title>
-      <link>https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding</link>
-      <description>Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces every value to its source and scores its own confidence. At Microsoft Ignite 2026...</description>
-      <pubDate>Fri, 11 Dec 2026 17:05:24 GMT</pubDate>
-      <guid isPermaLink="false">98fdc5b29b3454dfcde7</guid>
-      <category>published</category>
     </item>
   </channel>
 </rss>

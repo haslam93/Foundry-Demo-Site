@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "items": [
+    {
+      "id": "0282727429ec309d6ef8",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26T15:11:09Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Agent Framework: source and release notes",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/agent-framework/commit/e643cf85e1feca440ffecc48569489da0855e018",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Agent Framework",
+        "SDK",
+        "Agents"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "framework-repo",
+      "first_seen_at": "2026-12-27T13:41:53Z"
+    },
     {
       "id": "e2bc755ef6b88e24378e",
       "date": "2026-12-24",
@@ -4708,30 +4728,10 @@
       "summary_kind": "change_detection",
       "resource_id": "foundry-local",
       "first_seen_at": "2026-10-29T13:21:44Z"
-    },
-    {
-      "id": "741ed2606170eb85195e",
-      "date": "2026-10-29",
-      "published_at": "2026-10-29T12:39:43Z",
-      "date_kind": "updated",
-      "title": "Sample changed: Agent Framework: source and release notes",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://github.com/microsoft/agent-framework/commit/268461487a0299baf615f7ce75d23320a109c5d5",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Agent Framework",
-        "SDK",
-        "Agents"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "framework-repo",
-      "first_seen_at": "2026-10-29T13:21:44Z"
     }
   ],
   "schema_version": 3,
-  "last_checked": "2026-12-26T13:29:12Z",
+  "last_checked": "2026-12-27T13:41:53Z",
   "item_count": 240,
   "sources": [
     {
@@ -4740,8 +4740,8 @@
       "kind": "Release status",
       "url": "https://azure.microsoft.com/updates/?products=ai-foundry",
       "authority": "Availability announcements",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 31,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4752,8 +4752,8 @@
       "kind": "What's new",
       "url": "https://learn.microsoft.com/azure/foundry/whats-new-foundry",
       "authority": "Current product guidance, not a release feed",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4764,8 +4764,8 @@
       "kind": "Announcements",
       "url": "https://devblogs.microsoft.com/foundry/",
       "authority": "Launch context",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 10,
       "status": "ok",
       "latest_published": "2026-12-18"
@@ -4776,8 +4776,8 @@
       "kind": "SDK releases",
       "url": "https://github.com/microsoft/agent-framework/releases",
       "authority": "Repository release channel; not feature GA status",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 23,
       "status": "ok",
       "latest_published": "2026-12-18"
@@ -4788,8 +4788,8 @@
       "kind": "Runtime releases",
       "url": "https://github.com/microsoft/Foundry-Local/releases",
       "authority": "Repository release channel",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 13,
       "status": "ok",
       "latest_published": "2026-11-17"
@@ -4800,8 +4800,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-projects/",
       "authority": "Published package versions; individual APIs may be preview",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 9,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4812,8 +4812,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-evaluation/",
       "authority": "Published package versions; individual evaluators may be preview",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
       "items_seen": 8,
       "status": "ok",
       "latest_published": "2026-11-12"
@@ -4824,13 +4824,14 @@
       "kind": "Source changes",
       "url": "https://learn.microsoft.com/azure/foundry/",
       "authority": "Documentation edits and commits, not product launches",
-      "checked_at": "2026-12-26T13:29:12Z",
-      "last_success_at": "2026-12-26T13:29:12Z",
-      "items_seen": 0,
-      "status": "ok"
+      "checked_at": "2026-12-27T13:41:53Z",
+      "last_success_at": "2026-12-27T13:41:53Z",
+      "items_seen": 1,
+      "status": "ok",
+      "latest_published": "2026-12-26"
     }
   ],
-  "last_content_change_at": "2026-12-24T14:08:04Z",
+  "last_content_change_at": "2026-12-27T13:41:53Z",
   "refresh_interval_hours": 24,
   "stale_after_hours": 48,
   "releases": [
