@@ -4,7 +4,31 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 15:15:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:33:19 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry hosted-agent examples</title>
+      <link>https://github.com/microsoft-foundry/foundry-samples/commit/88a4e41c5817d7adb244296b6d6456a18f6aedb9</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 30 Dec 2026 10:15:30 GMT</pubDate>
+      <guid isPermaLink="false">28fa34bbf063afb670e8</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/29d1df840ec1a667ee0dfd4c7143545e7643c599</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 30 Dec 2026 14:13:13 GMT</pubDate>
+      <guid isPermaLink="false">e0a35d3751c2273c8ed9</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework Python samples</title>
+      <link>https://github.com/microsoft/agent-framework/commit/c5cc7bbcbd84b1f4472fd60f26d3233b440651d1</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Wed, 30 Dec 2026 08:01:53 GMT</pubDate>
+      <guid isPermaLink="false">2c1967239dc5e127fd0a</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Agent Framework: source and release notes</title>
       <link>https://github.com/microsoft/agent-framework/commit/8227856d0e4718b07e916f73b0b6758bc1e9ac24</link>
@@ -460,30 +484,6 @@
       <pubDate>Mon, 14 Dec 2026 05:47:37 GMT</pubDate>
       <guid isPermaLink="false">ad5ddb5a97e6a3926562</guid>
       <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework: source and release notes</title>
-      <link>https://github.com/microsoft/agent-framework/commit/1d7f293a888ab895824eb0b7375128eab096bbc8</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 14 Dec 2026 20:01:46 GMT</pubDate>
-      <guid isPermaLink="false">1842cb0ac8aa8eff61ac</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework Python samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/672f710be5f58a7c9437a352a0d39b7b26effbef</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Mon, 14 Dec 2026 18:21:06 GMT</pubDate>
-      <guid isPermaLink="false">032f1e95f5d6bbb57bd7</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app</title>
-      <link>https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app</link>
-      <description>Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It brings agent configuration, project...</description>
-      <pubDate>Mon, 14 Dec 2026 16:00:18 GMT</pubDate>
-      <guid isPermaLink="false">548f1522ee97b9788ab9</guid>
-      <category>published</category>
     </item>
   </channel>
 </rss>
