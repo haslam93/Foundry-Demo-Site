@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "items": [
+    {
+      "id": "7f3a045d023ed9935851",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T08:19:57Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Foundry Local runtime and Session API",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/foundry-local/commit/15cff2e970e54bba59a1f2844b2e84248141060b",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Local",
+        "Models",
+        "SDK"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "foundry-local",
+      "first_seen_at": "2027-01-01T15:11:11Z"
+    },
     {
       "id": "7816ce3f16e7fe408816",
       "date": "2026-12-31",
@@ -40,6 +60,26 @@
       "summary_kind": "change_detection",
       "resource_id": "framework-repo",
       "first_seen_at": "2026-12-31T14:44:54Z"
+    },
+    {
+      "id": "73500d6ddd888cfb4028",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T16:28:16Z",
+      "date_kind": "updated",
+      "title": "Sample changed: Agent Framework: source and release notes",
+      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
+      "url": "https://github.com/microsoft/agent-framework/commit/ad780750a9ef4f39efcf28c93973100c6359ea79",
+      "source": "resource-watch",
+      "source_label": "Documentation & sample watch",
+      "tags": [
+        "Source change",
+        "Agent Framework",
+        "SDK",
+        "Agents"
+      ],
+      "summary_kind": "change_detection",
+      "resource_id": "framework-repo",
+      "first_seen_at": "2027-01-01T15:11:11Z"
     },
     {
       "id": "28fa34bbf063afb670e8",
@@ -4683,53 +4723,10 @@
       "release_channel": "prerelease",
       "component": "Foundry Local / CLI",
       "first_seen_at": "2026-11-03T14:28:38Z"
-    },
-    {
-      "id": "29f1b03f94deb7828f28",
-      "date": "2026-10-31",
-      "published_at": "2026-10-31T09:05:56Z",
-      "date_kind": "updated",
-      "title": "Sample changed: Foundry Local runtime and Session API",
-      "summary": "The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.",
-      "url": "https://github.com/microsoft/foundry-local/commit/74543f17cfbcd3399ce112d31692a65eb9abd6e3",
-      "source": "resource-watch",
-      "source_label": "Documentation & sample watch",
-      "tags": [
-        "Source change",
-        "Local",
-        "Models",
-        "SDK"
-      ],
-      "summary_kind": "change_detection",
-      "resource_id": "foundry-local",
-      "first_seen_at": "2026-10-31T12:49:34Z"
-    },
-    {
-      "id": "67aef722e0c76d4e51ad",
-      "date": "2026-10-30",
-      "published_at": "2026-10-30T21:52:13Z",
-      "date_kind": "published",
-      "title": "python-1.24.0",
-      "summary": "[1.24.0] - 2026-10-30 > [!WARNING] > Redis context index migration: The beta RedisContextProvider now preserves exact scope identity and rejects the legacy raw-scope index schema. Delete the old context index and its context hashes, let the provider create a new index, and re-ingest the context...",
-      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.24.0",
-      "source": "agent-framework",
-      "source_label": "Microsoft Agent Framework",
-      "tags": [
-        "SDK",
-        "Hosted agents",
-        "Observability",
-        "Agent Framework",
-        "Agents",
-        "Tools & MCP"
-      ],
-      "summary_kind": "release_excerpt",
-      "release_channel": "stable",
-      "component": "Agent Framework / Python",
-      "first_seen_at": "2026-10-31T12:49:34Z"
     }
   ],
   "schema_version": 3,
-  "last_checked": "2026-12-31T14:44:54Z",
+  "last_checked": "2027-01-01T15:11:11Z",
   "item_count": 240,
   "sources": [
     {
@@ -4738,8 +4735,8 @@
       "kind": "Release status",
       "url": "https://azure.microsoft.com/updates/?products=ai-foundry",
       "authority": "Availability announcements",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
       "items_seen": 31,
       "status": "ok",
       "latest_published": "2026-11-24"
@@ -4750,8 +4747,8 @@
       "kind": "What's new",
       "url": "https://learn.microsoft.com/azure/foundry/whats-new-foundry",
       "authority": "Current product guidance, not a release feed",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
       "items_seen": 1,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4762,8 +4759,8 @@
       "kind": "Announcements",
       "url": "https://devblogs.microsoft.com/foundry/",
       "authority": "Launch context",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
       "items_seen": 10,
       "status": "ok",
       "latest_published": "2026-12-18"
@@ -4774,9 +4771,9 @@
       "kind": "SDK releases",
       "url": "https://github.com/microsoft/agent-framework/releases",
       "authority": "Repository release channel; not feature GA status",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
-      "items_seen": 22,
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
+      "items_seen": 21,
       "status": "ok",
       "latest_published": "2026-12-18"
     },
@@ -4786,8 +4783,8 @@
       "kind": "Runtime releases",
       "url": "https://github.com/microsoft/Foundry-Local/releases",
       "authority": "Repository release channel",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
       "items_seen": 12,
       "status": "ok",
       "latest_published": "2026-11-17"
@@ -4798,8 +4795,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-projects/",
       "authority": "Published package versions; individual APIs may be preview",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
       "items_seen": 9,
       "status": "ok",
       "latest_published": "2026-12-16"
@@ -4810,8 +4807,8 @@
       "kind": "Python package",
       "url": "https://pypi.org/project/azure-ai-evaluation/",
       "authority": "Published package versions; individual evaluators may be preview",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
       "items_seen": 8,
       "status": "ok",
       "latest_published": "2026-11-12"
@@ -4822,14 +4819,14 @@
       "kind": "Source changes",
       "url": "https://learn.microsoft.com/azure/foundry/",
       "authority": "Documentation edits and commits, not product launches",
-      "checked_at": "2026-12-31T14:44:54Z",
-      "last_success_at": "2026-12-31T14:44:54Z",
-      "items_seen": 5,
+      "checked_at": "2027-01-01T15:11:11Z",
+      "last_success_at": "2027-01-01T15:11:11Z",
+      "items_seen": 2,
       "status": "ok",
-      "latest_published": "2026-12-31"
+      "latest_published": "2027-01-01"
     }
   ],
-  "last_content_change_at": "2026-12-31T14:44:54Z",
+  "last_content_change_at": "2027-01-01T15:11:11Z",
   "refresh_interval_hours": 24,
   "stale_after_hours": 48,
   "releases": [

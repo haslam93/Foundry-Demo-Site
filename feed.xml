@@ -4,7 +4,15 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:44:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:11:11 GMT</lastBuildDate>
+    <item>
+      <title>Sample changed: Foundry Local runtime and Session API</title>
+      <link>https://github.com/microsoft/foundry-local/commit/15cff2e970e54bba59a1f2844b2e84248141060b</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Fri, 01 Jan 2027 08:19:57 GMT</pubDate>
+      <guid isPermaLink="false">7f3a045d023ed9935851</guid>
+      <category>updated</category>
+    </item>
     <item>
       <title>Sample changed: Foundry hosted-agent examples</title>
       <link>https://github.com/microsoft-foundry/foundry-samples/commit/595ac2c4a6d7d7fa7edf8aeb4af3267cc838cc16</link>
@@ -19,6 +27,14 @@
       <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
       <pubDate>Thu, 31 Dec 2026 09:58:25 GMT</pubDate>
       <guid isPermaLink="false">195538c38023bcd55561</guid>
+      <category>updated</category>
+    </item>
+    <item>
+      <title>Sample changed: Agent Framework: source and release notes</title>
+      <link>https://github.com/microsoft/agent-framework/commit/ad780750a9ef4f39efcf28c93973100c6359ea79</link>
+      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
+      <pubDate>Thu, 31 Dec 2026 16:28:16 GMT</pubDate>
+      <guid isPermaLink="false">73500d6ddd888cfb4028</guid>
       <category>updated</category>
     </item>
     <item>
@@ -468,22 +484,6 @@
       <pubDate>Tue, 15 Dec 2026 19:38:35 GMT</pubDate>
       <guid isPermaLink="false">606d48561cec40434053</guid>
       <category>published</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework: source and release notes</title>
-      <link>https://github.com/microsoft/agent-framework/commit/6d73938f84f1e5ad0fee6fa404bee2e3956fdd35</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 15 Dec 2026 19:32:25 GMT</pubDate>
-      <guid isPermaLink="false">b2d798379d54556758bd</guid>
-      <category>updated</category>
-    </item>
-    <item>
-      <title>Sample changed: Agent Framework Python samples</title>
-      <link>https://github.com/microsoft/agent-framework/commit/2efb45af254e3fd8735191ed431491ceb9ee6de5</link>
-      <description>The watched source changed since the previous check. Revisit its instructions before using the saved guide. This is a source change, not a product release.</description>
-      <pubDate>Tue, 15 Dec 2026 10:32:25 GMT</pubDate>
-      <guid isPermaLink="false">ade0e93239f79f7a6cf0</guid>
-      <category>updated</category>
     </item>
   </channel>
 </rss>
