@@ -4,7 +4,7 @@
     <title>Hammad's Microsoft Foundry Field Guide</title>
     <link>https://haslam93.github.io/Foundry-Demo-Site/</link>
     <description>Official Foundry releases, SDK versions and source changes.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 15:11:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:55:34 GMT</lastBuildDate>
     <item>
       <title>Sample changed: Foundry Local runtime and Session API</title>
       <link>https://github.com/microsoft/foundry-local/commit/15cff2e970e54bba59a1f2844b2e84248141060b</link>
